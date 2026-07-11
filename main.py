@@ -3,8 +3,8 @@ import numpy as np
 import joblib as jb
 
 
-model = jb.load("models/diabetes_model.pkl")
-scaler = jb.load("models/scaler.pkl")
+model = jb.load("diabetes_model.pkl")
+scaler = jb.load("scaler.pkl")
 
 st.set_page_config(
     page_title="AI Diabetes Prediction",
