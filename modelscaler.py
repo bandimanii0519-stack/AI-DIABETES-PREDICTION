@@ -1,4 +1,4 @@
-import joblib as jb
+import joblib 
 
 from sklearn.preprocessing import StandardScaler
 
@@ -6,6 +6,6 @@ from sklearn.preprocessing import StandardScaler
 sc=StandardScaler()
 
 
-jb.dump(sc, "models/scaler.pkl")
+joblib.dump(sc, "scaler.pkl")
 
 print("Scaler saved successfully!")

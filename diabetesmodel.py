@@ -22,6 +22,6 @@ model = RandomForestClassifier(random_state=42)
 
 model.fit(X_train, y_train)
 
-import joblib as jb
+import joblib 
 
-jb.dump(model, "models/diabetes_model.pkl")
+joblib.dump(model, "diabetes_model.pkl")
