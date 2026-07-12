@@ -26,6 +26,6 @@ model = RandomForestClassifier(random_state=42)
 model.fit(X_train, y_train)
 
 
-jb.dump(model, "models/diabetes_model.pkl")
-jb.dump(scaler, "models/scaler.pkl")
+jb.dump(model, "diabetes_model.pkl")
+jb.dump(scaler, "scaler.pkl")
 
